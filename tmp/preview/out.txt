@@ -1,3 +1,0 @@
-Testing Quick Look preview with files:
-	/Users/erezshetreat-klein/Downloads/Food Writing.pdf
-* /Users/erezshetreat-klein/Downloads/Food Writing.pdf produced a preview with a URL of type com.adobe.pdf
