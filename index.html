@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Food Writing Blog</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="container">
+      <h1>Food Writing Blog</h1>
+      <p class="subtitle">Read-only view.</p>
+
+      <section class="controls" aria-label="Search and tag filters">
+        <input id="search" type="search" placeholder="Search articles and tags..." />
+        <div id="tag-list" class="tag-row"></div>
+      </section>
+    </header>
+
+    <main class="container">
+      <div id="article-list" class="articles"></div>
+      <article id="active-article" class="post"></article>
+    </main>
+
+    <footer class="container">Food writing blog.</footer>
+    <script src="./viewer.js"></script>
+  </body>
+</html>
