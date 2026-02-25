@@ -12,8 +12,10 @@ const defaultArticles = [
     title: "Food Bio",
     date: "From Food Writing.pdf",
     tags: ["bio", "personal writing"],
-    images: [],
-    body: ["Paste your full Food Bio text here."],
+    images: ["https://loyal-maroon-wh0xcw4nkn.edgeone.app/Screen%20Shot%202024-03-18%20at%204.07.50%20PM.png"],
+    body: [`Erez Shetreat-Klein was an emerging culinary professional whose work was shaped by formal culinary education and hands-on experience in professional kitchens. Based in the Bronx, New York, he grew up with access to an extensive range of cuisines, developing an early familiarity with diverse culinary traditions through the city’s food culture rather than a single regional style. This exposure informed his curiosity-driven approach to food and his interest in understanding technique, culture, and intention behind what appears on the plate.
+At Johnson & Wales University, Erez pursued culinary studies that emphasized technical proficiency, food safety, sustainability, and thoughtful menu development. His professional experience included work in high-volume and fine-dining environments, where he developed a disciplined, detail-oriented approach to cooking while remaining attentive to the guest experience. As a culinary professional who enjoyed writing, he approached food writing as an extension of kitchen practice, valuing respect for craft over trend-driven language.
+Outside the kitchen, Erez enjoyed skiing, ice skating, and studying ecology, interests that reinforced his respect for seasonality, resource management, and systems thinking.`],
   },
   {
     title: "Food Memoir",
