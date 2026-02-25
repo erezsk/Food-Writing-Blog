@@ -5,8 +5,8 @@ const defaultArticles = [
     title: "Picture Analysis",
     date: "From Food Writing.pdf",
     tags: ["analysis", "visual writing"],
-    images: [],
-    body: ["Paste your full Picture Analysis text here."],
+    images: ["https://www.thegunnysack.com/wp-content/uploads/2024/03/Pomegranate-Fruit-Salsa-With-Cinnamon-Chips-Recipe-SQ-500x500.jpg"],
+    body: ["In this picture, we see what appears to be a fruit salad. The container holding the salad is half of a hollowed-out pomegranate. Around the fruit bowl are scattered pomegranate seeds, which I can only imagine are placed there for the picture. If not, that would mean that the person who made this salad was incredibly messy and was likely too lazy to clean up before taking the photo. Although the picture is focused on the fruit salad, in the blurred background, we can see the corner of another salad, as well as a compostable container, similar to one that you would see carrying fruits at a farmers' market. This container has what looks like thin toasted pieces of bread, almost like pita chips, but it’s hard to tell any more than that. Lastly, to the right of the pomegranate fruit salad, I noticed a teaspoon, probably for the purpose of using to eat the pomegranate."],
   },
   {
     title: "Food Bio",
