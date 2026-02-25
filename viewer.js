@@ -120,7 +120,7 @@ function renderActiveArticle() {
 
   const imageHtml = (article.images || [])
     .filter(Boolean)
-    .map((src) => `<img class="post-image" src="${src}" alt="${article.title}" />`)
+    .map((src) => `<img class="post-image" src="${src}" alt="${article.title}" style=" height: 330px; width: auto; " />`)
     .join("");
 
   activeRoot.innerHTML = `
